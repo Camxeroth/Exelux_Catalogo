@@ -1,0 +1,12 @@
+import sharp from 'sharp';
+import fs from 'node:fs';
+const dir='camisetas de 25';
+const files=fs.readdirSync(dir).filter(f=>f.endsWith('.png')).sort();
+const src=dir+'/'+files[1];
+console.log(src);
+const t0=Date.now();
+await sharp(src).resize({width:960}).webp({quality:80,effort:5}).toFile('_preview/bench.webp');
+console.log('webp',Date.now()-t0,fs.statSync('_preview/bench.webp').size);
+const t1=Date.now();
+await sharp(src).resize({width:960}).avif({quality:55,effort:4}).toFile('_preview/bench.avif');
+console.log('avif',Date.now()-t1,fs.statSync('_preview/bench.avif').size);

@@ -1,0 +1,17 @@
+# Dependencias y artefactos locales
+_tools/node_modules/
+_tools/.cache/
+.vercel/
+site/.vercel/
+
+# Respaldos y material de trabajo
+_backups/
+_preview/
+
+# Carpeta duplicada: la versión final vive en "pantalon ledawer 25"
+calentador solo implementar las imagenes/
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
+desktop.ini

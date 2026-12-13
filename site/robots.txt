@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exelux-store.vercel.app/sitemap.xml
